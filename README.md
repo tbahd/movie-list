@@ -4,6 +4,9 @@ This is a beginner React project I built to practice working with APIs, useEffec
 
 The app allows users to search for movies and see the results displayed in a clean, responsive grid layout.
 
+## Demo
+https://movie-gridlist.netlify.app/
+
 ## 🚀 What This App Does
 
 - Lets users search for movies by title
@@ -36,9 +39,9 @@ This project helped me better understand how React re-renders when state changes
 src/
  ├── App.jsx
  ├── components/
- │     ├── SearchBar.jsx
- │     ├── MovieGrid.jsx
- │     ├── MovieCard.jsx
+   ├── SearchBar.jsx
+   ├── MovieGrid.jsx
+   ├── MovieCard.jsx
 
 ## 🔑 How to Run This Project
 1️⃣ Clone the repository
